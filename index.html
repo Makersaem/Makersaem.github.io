@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>쌤작가 | 링크 모음</title>
+  <meta name="description" content="쌤작가의 유튜브, 블로그, 스마트스토어, SNS 링크를 한곳에서 만나보세요." />
+
+  <!-- SNS 공유 미리보기 -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="쌤작가 | 링크 모음" />
+  <meta property="og:description" content="당신의 이야기가 누군가에게 길이 되도록. 평범한 사람의 첫 책을 돕는 작가, 쌤작가입니다." />
+  <meta property="og:url" content="https://makersaem.github.io/" />
+  <meta property="og:image" content="https://makersaem.github.io/profile.jpg" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="icon" href="profile.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #f6f5f2;
+      --card: #ffffff;
+      --ink: #1b2233;
+      --muted: #6b7180;
+      --line: #e6e4df;
+      --navy: #1f2d4d;
+      --navy-soft: #eef1f7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 56px 20px 40px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { width: 100%; max-width: 440px; }
+
+    /* 프로필 */
+    .profile { text-align: center; margin-bottom: 36px; }
+    .avatar {
+      width: 112px; height: 112px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 30%;
+      border: 3px solid var(--card);
+      box-shadow: 0 0 0 1px var(--line), 0 8px 24px rgba(31, 45, 77, 0.12);
+    }
+    .name {
+      font-family: "Noto Serif KR", serif;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-top: 18px;
+    }
+    .role {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: var(--navy);
+      text-transform: uppercase;
+    }
+    .vision {
+      margin-top: 18px;
+      font-family: "Noto Serif KR", serif;
+      font-size: 17px;
+      font-weight: 600;
+      line-height: 1.5;
+      color: var(--ink);
+      word-break: keep-all;
+    }
+    .bio {
+      margin-top: 6px;
+      word-break: keep-all;
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    /* 섹션 */
+    .section-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+      margin: 28px 4px 10px;
+    }
+    .links { display: flex; flex-direction: column; gap: 10px; }
+
+    .link {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 18px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      text-decoration: none;
+      color: var(--ink);
+      transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .link:hover {
+      transform: translateY(-2px);
+      border-color: var(--navy);
+      box-shadow: 0 6px 18px rgba(31, 45, 77, 0.10);
+    }
+    .link:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+
+    .icon {
+      flex: none;
+      width: 40px; height: 40px;
+      border-radius: 10px;
+      background: var(--navy-soft);
+      display: grid;
+      place-items: center;
+    }
+    .icon svg { width: 20px; height: 20px; display: block; color: var(--navy); }
+
+    .text { flex: 1; min-width: 0; }
+    .title { font-size: 16px; font-weight: 600; }
+    .sub { font-size: 13px; color: var(--muted); margin-top: 2px; }
+    .arrow { flex: none; color: #b5b8c0; font-size: 18px; }
+
+    /* 대표 링크 강조 */
+    .link.primary {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #fff;
+    }
+    .link.primary .icon { background: rgba(255,255,255,0.12); }
+    .link.primary .icon svg { color: #fff; }
+    .link.primary .sub { color: rgba(255,255,255,0.7); }
+    .link.primary .arrow { color: rgba(255,255,255,0.6); }
+
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: #a0a4ad;
+      margin-top: 44px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+
+    <section class="profile">
+      <img class="avatar" src="profile.jpg" alt="쌤작가 프로필 사진" />
+      <h1 class="name">쌤작가</h1>
+      <span class="role">Writer · Creator</span>
+      <!-- ✏️ 소개 문구는 여기서 자유롭게 바꾸세요 -->
+      <p class="vision">당신의 이야기가 누군가에게 길이 되도록.</p>
+      <p class="bio">평범한 사람의 첫 책을 돕는 작가, 쌤작가입니다.</p>
+    </section>
+
+    <p class="section-label">CONTENTS</p>
+    <nav class="links">
+      <a class="link primary" href="https://www.youtube.com/@쌤작가" target="_blank" rel="noopener">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg></span>
+        <span class="text"><span class="title">유튜브</span><div class="sub">@쌤작가</div></span>
+        <span class="arrow">›</span>
+      </a>
+      <a class="link" href="https://blog.naver.com/saem3" target="_blank" rel="noopener">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4h4.6l4.8 7V4H19v16h-4.6l-4.8-7v7H5z"/></svg></span>
+        <span class="text"><span class="title">네이버 블로그</span><div class="sub">blog.naver.com/saem3</div></span>
+        <span class="arrow">›</span>
+      </a>
+      <a class="link" href="https://naver.me/GhbzlyXE" target="_blank" rel="noopener">
+        <span class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        </span>
+        <span class="text"><span class="title">스마트스토어</span><div class="sub">쌤작가의 강의</div></span>
+        <span class="arrow">›</span>
+      </a>
+    </nav>
+
+    <p class="section-label">BOOK · 『습관은 어떻게 인생이 되는가』</p>
+    <nav class="links">
+      <a class="link" href="https://product.kyobobook.co.kr/detail/S000001911379" target="_blank" rel="noopener">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span>
+        <span class="text"><span class="title">교보문고</span><div class="sub">교보문고에서 구매하기</div></span>
+        <span class="arrow">›</span>
+      </a>
+      <a class="link" href="https://www.yes24.com/product/goods/74599962" target="_blank" rel="noopener">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span>
+        <span class="text"><span class="title">YES24</span><div class="sub">YES24에서 구매하기</div></span>
+        <span class="arrow">›</span>
+      </a>
+      <a class="link" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=195228119" target="_blank" rel="noopener">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span>
+        <span class="text"><span class="title">알라딘</span><div class="sub">알라딘에서 구매하기</div></span>
+        <span class="arrow">›</span>
+      </a>
+    </nav>
+
+    <p class="section-label">SOCIAL</p>
+    <nav class="links">
+      <a class="link" href="https://www.instagram.com/makersaem" target="_blank" rel="noopener">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></span>
+        <span class="text"><span class="title">인스타그램</span><div class="sub">@makersaem</div></span>
+        <span class="arrow">›</span>
+      </a>
+      <a class="link" href="https://www.threads.net/@makersaem" target="_blank" rel="noopener">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/></svg></span>
+        <span class="text"><span class="title">스레드</span><div class="sub">@makersaem</div></span>
+        <span class="arrow">›</span>
+      </a>
+      <a class="link" href="https://x.com/MakerSaem" target="_blank" rel="noopener">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l16 16M20 4 4 20"/></svg></span>
+        <span class="text"><span class="title">X (트위터)</span><div class="sub">@MakerSaem</div></span>
+        <span class="arrow">›</span>
+      </a>
+    </nav>
+
+    <p class="section-label">CONTACT</p>
+    <nav class="links">
+      <a class="link" href="http://pf.kakao.com/_AlztG" target="_blank" rel="noopener">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.86 5.35 4.67 6.77-.2.74-.74 2.7-.85 3.12-.13.52.19.51.4.37.17-.11 2.66-1.8 3.73-2.53.67.1 1.35.15 2.05.15 5.52 0 10-3.58 10-8S17.52 3 12 3Z"/></svg></span>
+        <span class="text"><span class="title">카카오톡 채널</span><div class="sub">쌤작가 채널 추가 · 1:1 문의</div></span>
+        <span class="arrow">›</span>
+      </a>
+      <a class="link" href="mailto:makersaem@naver.com">
+        <span class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+        </span>
+        <span class="text"><span class="title">이메일 문의</span><div class="sub">makersaem@naver.com</div></span>
+        <span class="arrow">›</span>
+      </a>
+    </nav>
+
+    <footer>© 2026 쌤작가</footer>
+  </main>
+</body>
+</html>
